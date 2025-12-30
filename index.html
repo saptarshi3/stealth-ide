@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stealth IDE // Executive</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="layout-grid">
+        <!-- Toolbar -->
+        <header class="toolbar">
+            <div class="brand">
+                <span class="brand-text">EXEC_STEALTH_V1.0</span>
+            </div>
+            <div class="controls">
+                <div class="tabs-container">
+                    <button class="tab active" data-lang="cpp">C++</button>
+                    <button class="tab" data-lang="c">C</button>
+                    <button class="tab" data-lang="python">PYTHON</button>
+                    <button class="tab" data-lang="java">JAVA</button>
+                </div>
+                <div class="toggle-switch-container">
+                    <span class="label">MODE</span>
+                    <div class="toggle-switch" id="mode-toggle">
+                        <div class="knob"></div>
+                    </div>
+                </div>
+                <button id="run-btn" class="run-button">
+                    <div class="run-text">EXECUTE</div>
+                    <div class="run-indicator"></div>
+                </button>
+            </div>
+        </header>
+
+        <!-- Editor Container -->
+        <main class="editor-container" id="editor-wrapper">
+            <!-- CodeMirror will be injected here -->
+            <div class="scan-beam" id="scan-beam"></div>
+        </main>
+
+        <!-- Output Panel -->
+        <div class="output-panel" id="output-panel">
+            <div class="output-header">
+                <span class="term-title">TERMINAL // OUTPUT_STREAM</span>
+                <span class="status-indicator"></span>
+            </div>
+            <div class="output-content" id="output-content">
+            </div>
+        </div>
+    </div>
+    <script type="module" src="./main.js"></script>
+</body>
+
+</html>
